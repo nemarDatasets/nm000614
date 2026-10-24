@@ -1,0 +1,11 @@
+{
+  "rt_all": true,
+  "hours_report": 0.5411366666666668,
+  "n_subjects": 8,
+  "n_runs": 11,
+  "recording_types": [
+    "epoched"
+  ],
+  "source_draft": "work/dep1024e/f32817989/bids_draft",
+  "staged_by": "harness/dep1024e_stage.py"
+}

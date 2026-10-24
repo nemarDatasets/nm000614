@@ -1,0 +1,223 @@
+{
+ "runs": [
+  {
+   "file": "sub-372/ses-2018/ieeg/sub-372_ses-2018_task-propofol",
+   "source_subject": "372_2018_anesthesia",
+   "channel": "228",
+   "epochs": 900,
+   "samples": 201,
+   "states": {
+    "awake": 300,
+    "sedated": 300,
+    "unconscious": 300
+   },
+   "seconds": 180.9,
+   "float32_max_rel_err": 5.949722807017425e-08,
+   "float64_exact": true,
+   "readback_ok": true,
+   "awake_median_epoch_sd": 15.460849449889917,
+   "absmax": 402.3620877894567
+  },
+  {
+   "file": "sub-372/ses-2020/ieeg/sub-372_ses-2020_task-propofol",
+   "source_subject": "372_2020_anesthesia",
+   "channel": "25",
+   "epochs": 900,
+   "samples": 201,
+   "states": {
+    "awake": 300,
+    "sedated": 300,
+    "unconscious": 300
+   },
+   "seconds": 180.9,
+   "float32_max_rel_err": 5.9520218622143036e-08,
+   "float64_exact": true,
+   "readback_ok": true,
+   "awake_median_epoch_sd": 13.015695229851808,
+   "absmax": 247.1173659147692
+  },
+  {
+   "file": "sub-376/ses-pilot/ieeg/sub-376_ses-pilot_task-propofol",
+   "source_subject": "376",
+   "channel": "134",
+   "epochs": 692,
+   "samples": 201,
+   "states": {
+    "awake": 346,
+    "unconscious": 346
+   },
+   "seconds": 139.092,
+   "float32_max_rel_err": 5.9368832264858534e-08,
+   "float64_exact": true,
+   "readback_ok": true,
+   "awake_median_epoch_sd": 28.360425091372694,
+   "absmax": 393.8292517424816
+  },
+  {
+   "file": "sub-376/ses-2018/ieeg/sub-376_ses-2018_task-propofol",
+   "source_subject": "376_2018_anesthesia",
+   "channel": "139",
+   "epochs": 900,
+   "samples": 201,
+   "states": {
+    "awake": 300,
+    "sedated": 300,
+    "unconscious": 300
+   },
+   "seconds": 180.9,
+   "float32_max_rel_err": 5.9361681466720124e-08,
+   "float64_exact": true,
+   "readback_ok": true,
+   "awake_median_epoch_sd": 12.812444576995542,
+   "absmax": 159.05663466624108
+  },
+  {
+   "file": "sub-376/ses-2020/ieeg/sub-376_ses-2020_task-propofol",
+   "source_subject": "376_2020_anesthesia",
+   "channel": "4",
+   "epochs": 900,
+   "samples": 201,
+   "states": {
+    "awake": 300,
+    "sedated": 300,
+    "unconscious": 300
+   },
+   "seconds": 180.9,
+   "float32_max_rel_err": 5.955617363521155e-08,
+   "float64_exact": true,
+   "readback_ok": true,
+   "awake_median_epoch_sd": 16.148827698747393,
+   "absmax": 501.18143752846566
+  },
+  {
+   "file": "sub-394/ses-2018/ieeg/sub-394_ses-2018_task-propofol",
+   "source_subject": "394_2018_anesthesia",
+   "channel": "89",
+   "epochs": 900,
+   "samples": 201,
+   "states": {
+    "awake": 300,
+    "sedated": 300,
+    "unconscious": 300
+   },
+   "seconds": 180.9,
+   "float32_max_rel_err": 5.9485208845352136e-08,
+   "float64_exact": true,
+   "readback_ok": true,
+   "awake_median_epoch_sd": 9.165020866468435,
+   "absmax": 181.80783746717296
+  },
+  {
+   "file": "sub-399/ses-2018/ieeg/sub-399_ses-2018_task-propofol",
+   "source_subject": "399_2018_anesthesia",
+   "channel": "75",
+   "epochs": 900,
+   "samples": 201,
+   "states": {
+    "awake": 300,
+    "sedated": 300,
+    "unconscious": 300
+   },
+   "seconds": 180.9,
+   "float32_max_rel_err": 5.947441682274257e-08,
+   "float64_exact": true,
+   "readback_ok": true,
+   "awake_median_epoch_sd": 22.188114814578043,
+   "absmax": 314.8882240651517
+  },
+  {
+   "file": "sub-400/ses-2018/ieeg/sub-400_ses-2018_task-propofol",
+   "source_subject": "400_2018_anesthesia",
+   "channel": "134",
+   "epochs": 900,
+   "samples": 201,
+   "states": {
+    "awake": 300,
+    "sedated": 300,
+    "unconscious": 300
+   },
+   "seconds": 180.9,
+   "float32_max_rel_err": 5.9444346999287534e-08,
+   "float64_exact": true,
+   "readback_ok": true,
+   "awake_median_epoch_sd": 10.241924522095394,
+   "absmax": 100.97903602837263
+  },
+  {
+   "file": "sub-403/ses-2020/ieeg/sub-403_ses-2020_task-propofol",
+   "source_subject": "403_2020_anesthesia",
+   "channel": "34",
+   "epochs": 900,
+   "samples": 201,
+   "states": {
+    "awake": 300,
+    "sedated": 300,
+    "unconscious": 300
+   },
+   "seconds": 180.9,
+   "float32_max_rel_err": 5.952770817719705e-08,
+   "float64_exact": true,
+   "readback_ok": true,
+   "awake_median_epoch_sd": 18.604805032631674,
+   "absmax": 244.57803558120946
+  },
+  {
+   "file": "sub-409/ses-2020/ieeg/sub-409_ses-2020_task-propofol",
+   "source_subject": "409_2020_anesthesia",
+   "channel": "110",
+   "epochs": 900,
+   "samples": 201,
+   "states": {
+    "awake": 300,
+    "sedated": 300,
+    "unconscious": 300
+   },
+   "seconds": 180.9,
+   "float32_max_rel_err": 5.9437389048312185e-08,
+   "float64_exact": true,
+   "readback_ok": true,
+   "awake_median_epoch_sd": 19.294255425166533,
+   "absmax": 611.0942451026721
+  },
+  {
+   "file": "sub-423/ses-2020/ieeg/sub-423_ses-2020_task-propofol",
+   "source_subject": "423_2020_anesthesia",
+   "channel": "164",
+   "epochs": 900,
+   "samples": 201,
+   "states": {
+    "awake": 300,
+    "sedated": 300,
+    "unconscious": 300
+   },
+   "seconds": 180.9,
+   "float32_max_rel_err": 5.9477239604027517e-08,
+   "float64_exact": true,
+   "readback_ok": true,
+   "awake_median_epoch_sd": 22.814751841397225,
+   "absmax": 256.6927564801062
+  }
+ ],
+ "source_sha256": {
+  "data_figure1.mat": "297d307f1ca6736506d75ad73c66f8a8f81f6dda49d904cd0fa7b05d14409ab8",
+  "data_figure2A.mat": "c72b3c4d04cee0d03355c6a84339ecbff76306747d3eb065e63e488568de578b",
+  "data_figure2B.mat": "9f6be7c0960d9bbc23b4190ab7db12dacc50b2da736079793bb8e8fcadb561f2",
+  "data_figure2CD.mat": "b6ec8020a8855ab851515e80a7d9389aa4551ef71ed87a1fc43115d2cb5383a4",
+  "data_figure3.mat": "71fff9c64d7d4d24686d8631cb7cf51b8e0283bdeb205fbd3bd9e39f9ca9d92a",
+  "data_figure4.mat": "e960d8d74cec75f5214357ac0b91120ea06b32d447b58e289cb8c9573120a76d",
+  "data_figure5.mat": "7845c185964c1e93bd837b3f94818780f06627de98752255fccb18303ec1988b",
+  "data_figure6.mat": "fc113baa34cd5dcf26ab667940088dede64ec0cb2db82badbab813013aeabac3",
+  "data_supplementary_figure2.mat": "f14375fa8834f7ea535fc0c9559c0650fad587885cbd1fa8088f9d6e25b7f166",
+  "data_supplementary_figure3.mat": "d4c51825771d93b9ff080497b74932e6943eabd9676376b391a367570dfc51e3"
+ },
+ "macaque_rows_skipped": {
+  "macaque_rows_all_tables": 11568
+ },
+ "roundtrip_all_ok": true,
+ "hours": 0.5411366666666668,
+ "n_subjects": 8,
+ "n_runs": 11,
+ "n_epochs": 9692,
+ "sampling_frequency": 1000.0,
+ "sampling_frequency_source": "Stage 2 manuscript doi:10.31234/osf.io/7gync_v2 (not stored in the release)"
+}

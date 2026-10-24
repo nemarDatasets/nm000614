@@ -1,0 +1,19 @@
+{
+  "trial_type": {
+    "Description": "arousal state label of the epoch in the release",
+    "Levels": {
+      "awake": "awake (OAA/S 5)",
+      "sedated": "sedated (responds to loud/repeated commands)",
+      "unconscious": "unresponsive"
+    }
+  },
+  "propofol_dose": {
+    "Description": "value of the 'dose' field in the release label; the paper reports propofol infusion rates in microgram/kg/min (not restated in the release)"
+  },
+  "source_epoch": {
+    "Description": "epoch number within its state in the release label"
+  },
+  "sample": {
+    "Description": "first sample of the epoch in the concatenated run"
+  }
+}

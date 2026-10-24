@@ -1,0 +1,55 @@
+# Human frontal ECoG epochs across propofol-induced loss of responsiveness (figshare 32817989)
+
+Source: figshare record 32817989 (Monash Bridges, doi:10.26180/32817989.v1, CC BY 4.0), "data used to reproduce the figures
+presented in the Stage 2 manuscript of the registered report entitled 'Common Signatures of Loss of Responsiveness in Human and
+Macaque Electrocorticogram'" (Shimaoka, Hemmi, Leung, Price, Banks, Nourski, Tsuchiya; Stage 2 preprint
+doi:10.31234/osf.io/7gync_v2).
+
+## What is here
+The release holds figure-level hctsa results and, inside MATLAB tables (`TimeSeries_all` in data_figure2A/2CD/6 and
+data_supplementary_figure3, `data_barcode(2).TimeSeries` in data_figure5), the time series the authors fed to hctsa. This
+dataset contains only the HUMAN epochs: one frontal subdural ECoG contact per session, 200-ms epochs of 201 samples, labelled
+awake / sedated / unconscious under propofol (University of Iowa neurosurgical patients). 9692 epochs, 11 runs,
+8 people (sub-372, sub-376, sub-394, sub-399, sub-400, sub-403, sub-409, sub-423), 0.5411 h of epochs (not continuous). Every human epoch that occurs in several MAT files was
+checked to be bit-identical across them; each is written once. Macaque epochs (Macaca fuscata) are not included.
+
+- One run per source session: `ses-2018` / `ses-2020` are the release's session names "<patient>_2018_anesthesia" and
+  "<patient>_2020_anesthesia" (year only). `ses-pilot` is the human set labelled "376" in data_figure2A/2CD (the Stage 1 pilot
+  human, 346 awake + 346 unconscious epochs, contact 134). The paper describes the pilot participant as a 30-year-old male, while
+  the release labels of these epochs say female, 48 (the same as patient 376's other sessions); kept as released.
+- Epochs are written back to back (BrainVision float32, `RecordingType` epoched); each epoch starts with a `New Segment` marker
+  and an `events.tsv` row (state, the release's dose label, epoch number). They are not contiguous in time; their order within a
+  state is the release's epoch numbering, not necessarily recording order.
+- `sourcedata/figshare-32817989/`: the exact float64 values of every run (`*_epochs-float64.npy`, epochs x samples; float32 is not
+  exact for these values, max relative error < 1e-6) and the release label string of each epoch (`*_labels.tsv`).
+- The authors' preprocessing (paper): mean subtracted per epoch; line noise removed per epoch with Chronux rmlinesc (9 tapers, TW 5,
+  pad 2); human ECoG recorded with a TDT RZ2 at 2034.5 Hz, down-sampled to 1000 Hz and denoised (Kovach & Gander 2016). The full
+  recordings are not in the release ("available upon request ... University of Iowa Division of Sponsored Projects").
+
+## Sampling rate (NOT stated in the release)
+The release stores no sampling rate. `SamplingFrequency` = 1000 Hz is taken from the Stage 2 manuscript
+(doi:10.31234/osf.io/7gync_v2): "our main Registered Report analysis used brief 200-ms intracranial ECoG epochs sampled at 1 kHz",
+and for the human data "The recorded ECoG data were down sampled to 1000 Hz". 201 samples per 200-ms epoch agree with 1000 Hz.
+The analysis code (github.com/Chikayo-SH/xspecies-hctsa-stage2-public) states no rate. Treat 1000 Hz as derived from the paper,
+not from the data files.
+
+## Units (NOT stated)
+Neither the release nor the paper states the unit of the values; `units` = n/a. Per-run magnitudes are in
+code/conversion_report.json (median SD of awake epochs, absolute maximum). Values are written unchanged.
+
+## Ethics (quoted from the Stage 2 manuscript)
+"Research protocols involving human ECoG recording were approved by the University of Iowa Institutional Review Board and the
+National Institutes of Health, and written informed consent was obtained from all subjects."
+
+## Privacy
+Subjects are the release's numeric patient codes; ages and sex as labelled in the release. No names or dates besides the session
+year. The release MAT files themselves are not copied (they also hold macaque session names and figure data).
+
+## Private NEMAR copy
+Private NEMAR copy of figshare/Monash Bridges record 32817989 (doi:10.26180/32817989.v1; data of the Stage 2 registered report of Shimaoka et al.; human epochs only): https://doi.org/10.26180/32817989.v1. Do not publish.
+Licence: CC BY 4.0 (as stated on the figshare record).
+Dates in `code/` and `sourcedata/` text (archive record publication/modification stamps, converter run stamp; not recording dates) have the day set to 01, like every other date in this dataset.
+
+## Who may use the data
+Access is limited to the depositor and this dataset's NEMAR collaborators. Everyone else should obtain the data from the source
+(https://doi.org/10.26180/32817989.v1).

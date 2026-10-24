@@ -1,0 +1,16 @@
+{
+  "species": {
+    "Description": "species"
+  },
+  "age": {
+    "Description": "age as labelled in the release",
+    "Units": "year"
+  },
+  "sex": {
+    "Description": "sex as labelled in the release",
+    "Levels": {
+      "male": "male",
+      "female": "female"
+    }
+  }
+}

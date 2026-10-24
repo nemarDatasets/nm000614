@@ -1,0 +1,37 @@
+{
+  "Name": "Human single-channel frontal ECoG epochs across propofol-induced loss of responsiveness (figshare 32817989, Shimaoka et al. registered report)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Daisuke Shimaoka",
+    "Chikayo Hemmi",
+    "Angus Leung",
+    "Nicholas Seow Chiang Price",
+    "Matthew I. Banks",
+    "Kirill V. Nourski",
+    "Naotsugu Tsuchiya"
+  ],
+  "HowToAcknowledge": "Cite Shimaoka D, Hemmi C, Leung A, Price N, Banks MI, Nourski KV, Tsuchiya N. Registered report: Common signatures of loss of responsiveness in human and macaque electrocorticogram (Stage 2, PsyArXiv doi:10.31234/osf.io/7gync_v2) and the figshare record doi:10.26180/32817989.v1.",
+  "EthicsApprovals": [
+    "University of Iowa Institutional Review Board and the National Institutes of Health (as stated in the Stage 2 manuscript; protocol number not stated)"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.26180/32817989.v1",
+    "https://doi.org/10.31234/osf.io/7gync_v2",
+    "https://github.com/Chikayo-SH/xspecies-hctsa-stage2-public",
+    "https://osf.io/zfwra/"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.26180/32817989.v1",
+      "URL": "https://doi.org/10.26180/32817989.v1"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "dep1024e_conv32817989.py",
+      "Description": "harness/dep1024e_conv32817989.py (fig328-470units-1024 lane, October 2026): human epochs from the release MATLAB tables, BrainVision float32 + exact float64 in sourcedata"
+    }
+  ]
+}
