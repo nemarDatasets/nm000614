@@ -1,0 +1,95 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Daisuke Shimaoka": {
+      "orcid": "0000-0002-9435-5448"
+    },
+    "Chikayo Hemmi": {
+      "orcid": "0009-0002-3815-8164"
+    },
+    "Angus Leung": {
+      "orcid": "0000-0003-0926-5534"
+    },
+    "Nicholas Seow Chiang Price": {},
+    "Matthew I. Banks": {},
+    "Kirill V. Nourski": {},
+    "Naotsugu Tsuchiya": {
+      "orcid": "0000-0003-4216-8701"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.26180/32817989.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.31234/osf.io/7gync_v2",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000614",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000614",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Human single-channel frontal ECoG epochs across propofol-induced loss of responsiveness (figshare 32817989, Shimaoka et al. registered report)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "22.30 MB (34 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".npy",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Single-channel frontal subdural electrocorticography (ECoG) epochs from University of Iowa neurosurgical patients recorded across propofol-induced loss of responsiveness. The dataset contains 9692 200-ms epochs (201 samples) from 8 people across 11 runs, labelled awake, sedated or unconscious. It is the human subset of the data used to reproduce the figures of the Stage 2 registered report on common signatures of loss of responsiveness in human and macaque ECoG.",
+  "methods_description": "Human ECoG was recorded from one frontal subdural contact per session with a TDT RZ2 at 2034.5 Hz, down-sampled to 1000 Hz and denoised. Per epoch, the mean was subtracted and line noise was removed with Chronux rmlinesc. Epochs are 200 ms long and are labelled by state under propofol (awake, sedated, unconscious). They are stored as BrainVision float32, with exact float64 values kept in sourcedata.",
+  "keywords": [
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+    },
+    {
+      "term": "Propofol",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015742"
+    },
+    {
+      "term": "Consciousness",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003243"
+    },
+    {
+      "term": "ECoG"
+    },
+    {
+      "term": "loss of responsiveness"
+    },
+    {
+      "term": "anesthesia"
+    },
+    {
+      "term": "hctsa"
+    }
+  ],
+  "source_hash": "ef03617b85e752eebdab60f350c16867bb8da9a572494374bc2751902b9f4d36"
+}
