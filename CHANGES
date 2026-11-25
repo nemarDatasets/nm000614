@@ -1,2 +1,5 @@
+1.0.1 2026-11-25
+  - Add verified University of Iowa IRB & NIH ethics approval from Stage 2 Registered Report (doi:10.31234/osf.io/7gync_v2), clean Name, and add BIDS validation CI workflows.
+
 1.0.0 2026-10-01
   - Private NEMAR copy: human ECoG epochs of figshare 32817989 converted to BIDS (dep1024e).
