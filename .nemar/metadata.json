@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Human single-channel frontal electrocorticography epochs across propofol-induced loss of responsiveness",
+  "description": "Single-channel frontal subdural electrocorticography (ECoG) epochs from eight University of Iowa neurosurgical patients recorded across propofol-induced loss of responsiveness. The dataset contains 9692 brief 200-ms epochs (201 samples at 1 kHz) labelled awake, sedated or unconscious, across 11 runs. It supports reproduction of the figures in the Stage 2 registered report on common signatures of loss of responsiveness in human and macaque ECoG. Macaque data are not included.",
+  "methods_description": "Human ECoG was recorded from one frontal subdural contact per session with a TDT RZ2 system at 2034.5 Hz, then down-sampled to 1000 Hz and denoised. Per epoch, the mean was subtracted and line noise was removed with Chronux rmlinesc. Epochs of 200 ms were labelled awake, sedated or unconscious under propofol and stored as BrainVision float32, with exact float64 values in sourcedata.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Daisuke Shimaoka": {
       "orcid": "0000-0002-9435-5448"
@@ -18,6 +23,35 @@
       "orcid": "0000-0003-4216-8701"
     }
   },
+  "keywords": [
+    {
+      "term": "electrocorticography"
+    },
+    {
+      "term": "ECoG"
+    },
+    {
+      "term": "Propofol",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015742"
+    },
+    {
+      "term": "loss of responsiveness"
+    },
+    {
+      "term": "Anesthesia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000758"
+    },
+    {
+      "term": "Consciousness",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003243"
+    },
+    {
+      "term": "hctsa"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.26180/32817989.v1",
@@ -27,7 +61,7 @@
     {
       "identifier": "10.31234/osf.io/7gync_v2",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000614",
@@ -40,56 +74,24 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Human single-channel frontal ECoG epochs across propofol-induced loss of responsiveness (figshare 32817989, Shimaoka et al. registered report)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "22.30 MB (34 files)"
   ],
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".npy",
     ".py",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Single-channel frontal subdural electrocorticography (ECoG) epochs from University of Iowa neurosurgical patients recorded across propofol-induced loss of responsiveness. The dataset contains 9692 200-ms epochs (201 samples) from 8 people across 11 runs, labelled awake, sedated or unconscious. It is the human subset of the data used to reproduce the figures of the Stage 2 registered report on common signatures of loss of responsiveness in human and macaque ECoG.",
-  "methods_description": "Human ECoG was recorded from one frontal subdural contact per session with a TDT RZ2 at 2034.5 Hz, down-sampled to 1000 Hz and denoised. Per epoch, the mean was subtracted and line noise was removed with Chronux rmlinesc. Epochs are 200 ms long and are labelled by state under propofol (awake, sedated, unconscious). They are stored as BrainVision float32, with exact float64 values kept in sourcedata.",
-  "keywords": [
-    {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
-    },
-    {
-      "term": "Propofol",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015742"
-    },
-    {
-      "term": "Consciousness",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003243"
-    },
-    {
-      "term": "ECoG"
-    },
-    {
-      "term": "loss of responsiveness"
-    },
-    {
-      "term": "anesthesia"
-    },
-    {
-      "term": "hctsa"
-    }
-  ],
-  "source_hash": "ef03617b85e752eebdab60f350c16867bb8da9a572494374bc2751902b9f4d36"
+  "source_hash": "bef87f584771fb55c0ab2f74bf4fd736fe1c9de805a2fa431f638bfa680cbc33"
 }
