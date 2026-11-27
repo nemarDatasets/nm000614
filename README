@@ -45,11 +45,10 @@ National Institutes of Health, and written informed consent was obtained from al
 Subjects are the release's numeric patient codes; ages and sex as labelled in the release. No names or dates besides the session
 year. The release MAT files themselves are not copied (they also hold macaque session names and figure data).
 
-## Private NEMAR copy
-Private NEMAR copy of figshare/Monash Bridges record 32817989 (doi:10.26180/32817989.v1; data of the Stage 2 registered report of Shimaoka et al.; human epochs only): https://doi.org/10.26180/32817989.v1. Do not publish.
+## Source and provenance
+NEMAR BIDS release of figshare/Monash Bridges record 32817989 (doi:10.26180/32817989.v1; data of the Stage 2 registered report of Shimaoka et al.; human epochs only): https://doi.org/10.26180/32817989.v1.
 Licence: CC BY 4.0 (as stated on the figshare record).
 Dates in `code/` and `sourcedata/` text (archive record publication/modification stamps, converter run stamp; not recording dates) have the day set to 01, like every other date in this dataset.
 
 ## Who may use the data
-Access is limited to the depositor and this dataset's NEMAR collaborators. Everyone else should obtain the data from the source
 (https://doi.org/10.26180/32817989.v1).
