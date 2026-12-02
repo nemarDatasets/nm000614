@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Human single-channel frontal electrocorticography epochs across propofol-induced loss of responsiveness",
-  "description": "Single-channel frontal subdural electrocorticography (ECoG) epochs from eight University of Iowa neurosurgical patients recorded across propofol-induced loss of responsiveness. The dataset contains 9692 brief 200-ms epochs (201 samples at 1 kHz) labelled awake, sedated or unconscious, across 11 runs. It supports reproduction of the figures in the Stage 2 registered report on common signatures of loss of responsiveness in human and macaque ECoG. Macaque data are not included.",
-  "methods_description": "Human ECoG was recorded from one frontal subdural contact per session with a TDT RZ2 system at 2034.5 Hz, then down-sampled to 1000 Hz and denoised. Per epoch, the mean was subtracted and line noise was removed with Chronux rmlinesc. Epochs of 200 ms were labelled awake, sedated or unconscious under propofol and stored as BrainVision float32, with exact float64 values in sourcedata.",
+  "title": "Human frontal ECoG epochs across propofol-induced loss of responsiveness (figshare 32817989)",
+  "description": "Human frontal subdural electrocorticography (ECoG) epochs recorded in University of Iowa neurosurgical patients during propofol-induced loss of responsiveness. The dataset contains 9692 brief 200-ms epochs (201 samples, 1 kHz) from 8 participants across 11 runs, labelled awake, sedated or unconscious. It is a BIDS conversion of the figshare release accompanying the Stage 2 registered report on common signatures of loss of responsiveness in human and macaque ECoG; macaque data are not included.",
+  "methods_description": "Human ECoG was recorded with a TDT RZ2 system at 2034.5 Hz, down-sampled to 1000 Hz and denoised. One frontal subdural contact per session was used. Epochs of 200 ms were mean-subtracted and line noise was removed per epoch with Chronux rmlinesc. Epochs are stored as BrainVision float32, with exact float64 values in sourcedata.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,10 +25,12 @@
   },
   "keywords": [
     {
-      "term": "electrocorticography"
+      "term": "ECoG"
     },
     {
-      "term": "ECoG"
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
       "term": "Propofol",
@@ -39,14 +41,10 @@
       "term": "loss of responsiveness"
     },
     {
-      "term": "Anesthesia",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000758"
+      "term": "anesthesia"
     },
     {
-      "term": "Consciousness",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003243"
+      "term": "consciousness"
     },
     {
       "term": "hctsa"
@@ -93,5 +91,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "bef87f584771fb55c0ab2f74bf4fd736fe1c9de805a2fa431f638bfa680cbc33"
+  "source_hash": "db199243e962dc8c33d4f1f6bb394ee912b0406eb05d8fb1f67969ac1ee05035"
 }
