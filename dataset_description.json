@@ -35,5 +35,5 @@
       "Description": "harness/dep1024e_conv32817989.py (fig328-470units-1024 lane, October 2026): human epochs from the release MATLAB tables, BrainVision float32 + exact float64 in sourcedata"
     }
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }
