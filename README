@@ -45,6 +45,11 @@ National Institutes of Health, and written informed consent was obtained from al
 Subjects are the release's numeric patient codes; ages and sex as labelled in the release. No names or dates besides the session
 year. The release MAT files themselves are not copied (they also hold macaque session names and figure data).
 
+
+## Citation and contact
+
+Daisuke Shimaoka, Chikayo Hemmi, Angus Leung, Nicholas Seow Chiang Price, Matthew I. Banks, Kirill V. Nourski, Naotsugu Tsuchiya. "Human frontal ECoG epochs across propofol-induced loss of responsiveness (figshare 32817989)". https://doi.org/10.26180/32817989.v1. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source and provenance
 NEMAR BIDS release of figshare/Monash Bridges record 32817989 (doi:10.26180/32817989.v1; data of the Stage 2 registered report of Shimaoka et al.; human epochs only): https://doi.org/10.26180/32817989.v1.
 Licence: CC BY 4.0 (as stated on the figshare record).
@@ -52,3 +57,12 @@ Dates in `code/` and `sourcedata/` text (archive record publication/modification
 
 ## Who may use the data
 (https://doi.org/10.26180/32817989.v1).
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: University of Iowa Institutional Review Board and the National Institutes of Health; written informed consent obtained from all subjects (Shimaoka et al., Stage 2 Registered Report, doi:10.31234/osf.io/7gync_v2)..
+
+## At a glance
+
+- 8 participant(s); task(s): propofol (conversion is signal-identical; details in Conversion below).
