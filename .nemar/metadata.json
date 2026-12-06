@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Common signatures of loss of responsiveness in human and macaque electrocorticogram",
-  "description": "Human frontal subdural electrocorticography (ECoG) epochs recorded in University of Iowa neurosurgical patients during propofol-induced loss of responsiveness. The dataset contains 9692 brief 200-ms epochs (201 samples, 1 kHz) from 8 participants across 11 runs, labelled awake, sedated or unconscious. It is a BIDS conversion of the figshare release accompanying the Stage 2 registered report on common signatures of loss of responsiveness in human and macaque ECoG; macaque data are not included.",
-  "methods_description": "Human ECoG was recorded with a TDT RZ2 system at 2034.5 Hz, down-sampled to 1000 Hz and denoised. One frontal subdural contact per session was used. Epochs of 200 ms were mean-subtracted and line noise was removed per epoch with Chronux rmlinesc. Epochs are stored as BrainVision float32, with exact float64 values in sourcedata.",
+  "description": "This BIDS derivative dataset contains human frontal subdural electrocorticography (ECoG) epochs from neurosurgical epilepsy patients at the University of Iowa, recorded across awake, sedated, and unconscious propofol states. It comprises 9,692 noncontiguous 200-ms epochs from 8 patients, converted from the upstream Monash Figshare deposit into BrainVision float32 BIDS-iEEG format with per-epoch state and dose events. It supports cross-species analysis of signatures of loss of responsiveness; macaque recordings are excluded.",
+  "methods_description": "Subdural ECoG was acquired with a Tucker-Davis Technologies RZ2 system at 2034.5 Hz, downsampled to 1000 Hz, denoised, and segmented into 200-ms epochs across propofol states. Epochs were mean-subtracted and line-noise filtered with Chronux rmlinesc (9 tapers, TW=5, pad=2). The upstream arrays were then converted to BrainVision IEEE float32 BIDS-iEEG format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -25,12 +25,10 @@
   },
   "keywords": [
     {
-      "term": "ECoG"
+      "term": "electrocorticography"
     },
     {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+      "term": "ECoG"
     },
     {
       "term": "Propofol",
@@ -44,10 +42,12 @@
       "term": "anesthesia"
     },
     {
-      "term": "consciousness"
+      "term": "Consciousness",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003243"
     },
     {
-      "term": "hctsa"
+      "term": "iEEG"
     }
   ],
   "related_identifiers": [
@@ -84,12 +84,11 @@
     ".eeg",
     ".json",
     ".md",
-    ".npy",
     ".py",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "db199243e962dc8c33d4f1f6bb394ee912b0406eb05d8fb1f67969ac1ee05035"
+  "source_hash": "ba15dfbb6a3ecc73667f6808a737ab75580f353836f855c351c6132aa5e7c282"
 }
