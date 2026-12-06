@@ -1,5 +1,6 @@
 {
   "iEEGCoordinateSystem": "Other",
   "iEEGCoordinateUnits": "n/a",
-  "iEEGCoordinateSystemDescription": "No electrode coordinates in the release; the release labels the contact's lobe as frontal (column group)."
+  "iEEGCoordinateSystemDescription": "No electrode coordinates in the release; the release labels the contact's lobe as frontal (column group).",
+  "SpatialReference": "n/a (no anatomical reference image or contact coordinates distributed upstream)"
 }

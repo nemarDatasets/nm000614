@@ -1,11 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Human frontal ECoG epochs across propofol-induced loss of responsiveness (figshare 32817989)",
+  "title": "Common signatures of loss of responsiveness in human and macaque electrocorticogram",
   "description": "Human frontal subdural electrocorticography (ECoG) epochs recorded in University of Iowa neurosurgical patients during propofol-induced loss of responsiveness. The dataset contains 9692 brief 200-ms epochs (201 samples, 1 kHz) from 8 participants across 11 runs, labelled awake, sedated or unconscious. It is a BIDS conversion of the figshare release accompanying the Stage 2 registered report on common signatures of loss of responsiveness in human and macaque ECoG; macaque data are not included.",
   "methods_description": "Human ECoG was recorded with a TDT RZ2 system at 2034.5 Hz, down-sampled to 1000 Hz and denoised. One frontal subdural contact per session was used. Epochs of 200 ms were mean-subtracted and line noise was removed per epoch with Chronux rmlinesc. Epochs are stored as BrainVision float32, with exact float64 values in sourcedata.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Daisuke Shimaoka": {
       "orcid": "0000-0002-9435-5448"

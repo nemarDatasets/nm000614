@@ -1,0 +1,15 @@
+{
+  "SpatialReference": "n/a (no anatomical reference image or contact coordinates distributed upstream)",
+  "name": {
+    "Description": "Subdural contact identifier"
+  },
+  "x": {
+    "Description": "x coordinate (n/a; not distributed)"
+  },
+  "y": {
+    "Description": "y coordinate (n/a; not distributed)"
+  },
+  "z": {
+    "Description": "z coordinate (n/a; not distributed)"
+  }
+}

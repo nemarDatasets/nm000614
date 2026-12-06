@@ -12,7 +12,7 @@ consistent with 201 samples per 200-ms epoch. Units: not stated anywhere -> n/a.
 Usage: dep1024e_conv32817989.py <release files dir> <out bids dir>"""
 import os, sys, json, glob, hashlib, collections, shutil
 import numpy as np
-R = "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261001"
+R = "<workspace>"
 sys.path.insert(0, R + "/pylib_matio")
 from matio import load_from_mat
 import pandas as pd
@@ -101,7 +101,7 @@ for (subj, ch), keys in sorted(runs.items()):
     x32.tofile(f"{T}/{base}_ieeg.eeg")
     chname = f"ch{ch}"
     W(f"{T}/{base}_ieeg.vhdr", f"""Brain Vision Data Exchange Header File Version 1.0
-; Written by harness/dep1024e_conv32817989.py from figshare 32817989 (epochs written back to back)
+; Written by utilities/dep1024e_conv32817989.py from figshare 32817989 (epochs written back to back)
 
 [Common Infos]
 Codepage=UTF-8
@@ -189,7 +189,7 @@ W(f"{T}/dataset_description.json", json.dumps({
     "EthicsApprovals": ["University of Iowa Institutional Review Board and the National Institutes of Health (as stated in the Stage 2 manuscript; protocol number not stated)"],
     "ReferencesAndLinks": ["https://doi.org/10.26180/32817989.v1", "https://doi.org/10.31234/osf.io/7gync_v2", "https://github.com/Chikayo-SH/xspecies-hctsa-stage2-public", "https://osf.io/zfwra/"],
     "SourceDatasets": [{"DOI": "doi:10.26180/32817989.v1", "URL": "https://doi.org/10.26180/32817989.v1"}],
-    "GeneratedBy": [{"Name": "dep1024e_conv32817989.py", "Description": "harness/dep1024e_conv32817989.py (fig328-470units-1024 lane, October 2026): human epochs from the release MATLAB tables, BrainVision float32 + exact float64 in sourcedata"}]},
+    "GeneratedBy": [{"Name": "dep1024e_conv32817989.py", "Description": "utilities/dep1024e_conv32817989.py (fig328-470units-1024 lane, October 2026): human epochs from the release MATLAB tables, BrainVision float32 + exact float64 in sourcedata"}]},
     indent=2, ensure_ascii=False) + "\n")
 sub_list = ", ".join(f"sub-{s}" for s in sorted(part))
 hours = tot_s / 3600

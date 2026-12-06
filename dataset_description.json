@@ -1,7 +1,7 @@
 {
-  "Name": "Human frontal ECoG epochs across propofol-induced loss of responsiveness (figshare 32817989)",
+  "Name": "Common signatures of loss of responsiveness in human and macaque electrocorticogram",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Daisuke Shimaoka",
@@ -12,16 +12,13 @@
     "Kirill V. Nourski",
     "Naotsugu Tsuchiya"
   ],
-  "HowToAcknowledge": "Cite Shimaoka D, Hemmi C, Leung A, Price N, Banks MI, Nourski KV, Tsuchiya N. Registered report: Common signatures of loss of responsiveness in human and macaque electrocorticogram (Stage 2, PsyArXiv doi:10.31234/osf.io/7gync_v2) and the figshare record doi:10.26180/32817989.v1.",
+  "HowToAcknowledge": "Please cite \"Common signatures of loss of responsiveness in human and macaque electrocorticogram\" (https://doi.org/10.26180/32817989.v1) and the associated study (https://doi.org/10.31234/osf.io/7gync_v2).",
   "EthicsApprovals": [
-    "University of Iowa Institutional Review Board and the National Institutes of Health; written informed consent obtained from all subjects (Shimaoka et al., Stage 2 Registered Report, doi:10.31234/osf.io/7gync_v2)."
+    "Research protocols involving human ECoG recording were approved by the University of Iowa Institutional Review Board and the National Institutes of Health, and written informed consent was obtained from all subjects."
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.26180/32817989.v1",
-    "https://doi.org/10.31234/osf.io/7gync_v2",
-    "https://github.com/Chikayo-SH/xspecies-hctsa-stage2-public",
-    "https://osf.io/zfwra/",
-    "https://osf.io/zfwra/overview"
+    "https://github.com/Chikayo-SH/xspecies-hctsa-stage2-public"
   ],
   "SourceDatasets": [
     {
@@ -31,9 +28,13 @@
   ],
   "GeneratedBy": [
     {
+      "Name": "Upstream author preprocessing (Shimaoka et al.)",
+      "Description": "Human frontal subdural ECoG recorded on a TDT RZ2 at 2034.5 Hz was downsampled to 1000 Hz, denoised (Kovach & Gander, 2016), segmented into noncontiguous 200-ms (201-sample) epochs across awake, sedated, and unconscious propofol states, mean-subtracted per epoch, and line-noise attenuated per epoch via Chronux rmlinesc (9 tapers, TW=5, pad=2) prior to upstream release."
+    },
+    {
       "Name": "dep1024e_conv32817989.py",
-      "Description": "harness/dep1024e_conv32817989.py (fig328-470units-1024 lane, October 2026): human epochs from the release MATLAB tables, BrainVision float32 + exact float64 in sourcedata"
+      "Description": "Extraction of the human-only 200-ms ECoG epoch arrays (TimeSeries_all and data_barcode(2).TimeSeries) from Monash Figshare 10.26180/32817989.v1 into BrainVision IEEE float32 BIDS-iEEG format (macaque recordings excluded)."
     }
   ],
-  "Version": "1.0.3"
+  "Version": "1.0.4"
 }
