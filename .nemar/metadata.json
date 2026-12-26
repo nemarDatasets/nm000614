@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Common signatures of loss of responsiveness in human and macaque electrocorticogram",
-  "description": "A BIDS-iEEG derivative containing the human frontal subdural electrocorticogram (ECoG) epochs from a propofol titration study of loss of responsiveness. Eight participants contribute 11 single-channel recordings comprising 9,692 noncontiguous 200-ms epochs, labelled as awake, sedated or unconscious. The data are extracted from a cross-species (human and macaque) study, and the macaque recordings are excluded.",
-  "methods_description": "Human frontal subdural ECoG was recorded with a Tucker-Davis Technologies RZ2 system during propofol titration, in auditory stimulation and no-task resting protocols. For the auditory protocol the authors describe acquisition at 2034.5 Hz, downsampling to 1000 Hz and denoising. For the pilot they describe mean subtraction and Chronux line noise removal. Epochs of 200 ms were converted to BrainVision IEEE float32 format with event markers for state labels.",
+  "description": "A BIDS-iEEG derivative of the human frontal subdural electrocorticogram (ECoG) epochs recorded during propofol titration, extracted from a cross-species study of loss of responsiveness. It contains 9,692 noncontiguous 200-ms epochs from eight participants, stored as single-channel BrainVision files. Epochs are labeled by state (awake, sedated, unconscious) across auditory, resting, and pilot sessions. Macaque data and full continuous recordings are excluded.",
+  "methods_description": "Human frontal subdural ECoG was recorded with a Tucker-Davis Technologies RZ2 system during a propofol titration protocol. The authors describe acquisition at 2034.5 Hz, downsampling to 1000 Hz and denoising for the auditory protocol, and mean subtraction and Chronux line noise removal for the pilot. Epochs of 200 ms were extracted from the source MATLAB files and written as IEEE float32 BrainVision files with state labels of awake, sedated or unconscious.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -25,26 +25,27 @@
   },
   "keywords": [
     {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH"
+      "term": "electrocorticography"
+    },
+    {
+      "term": "ECoG"
     },
     {
       "term": "iEEG"
     },
     {
       "term": "Propofol",
-      "subject_scheme": "MeSH"
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015742"
     },
     {
       "term": "loss of responsiveness"
     },
     {
-      "term": "Consciousness",
-      "subject_scheme": "MeSH"
+      "term": "consciousness"
     },
     {
-      "term": "Anesthesia",
-      "subject_scheme": "MeSH"
+      "term": "anesthesia"
     }
   ],
   "related_identifiers": [
@@ -56,7 +57,7 @@
     {
       "identifier": "10.31234/osf.io/7gync_v2",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000614",
@@ -88,5 +89,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "dfec40abcd0601c5f1eb6661404fdfb0c5ebc4fd5e251728f5235bc60e53dc97"
+  "source_hash": "19a098ded57f3c1443c92bfaff856d69e59a1f63e6f92b3623ef82bb27a9c47a"
 }
