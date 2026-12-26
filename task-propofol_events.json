@@ -1,4 +1,5 @@
 {
+  "Description": "One row per concatenated epoch with responsiveness state, dose label and within-state epoch index.",
   "trial_type": {
     "Description": "arousal state label of the epoch in the release",
     "Levels": {

@@ -1,2 +1,2 @@
 name	type	units	low_cutoff	high_cutoff	sampling_frequency	status	description
-ch4	ECOG	n/a	n/a	n/a	1000	good	single frontal subdural ECoG contact (source channel index 4); per-epoch mean removed and line noise removed (Chronux rmlinesc) by the authors; sampling rate 1000 Hz from the Stage 2 manuscript (not stored in the release); unit not stated by the source
+ch4	ECOG	n/a	n/a	n/a	1000	good	single frontal subdural ECoG contact (source channel index 4); sampling rate 1000 Hz from the Stage 2 manuscript (not stored in the release); unit not stated by the source

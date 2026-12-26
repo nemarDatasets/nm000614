@@ -1,15 +1,19 @@
 {
+  "Description": "Single frontal contact. The source gives no coordinates, so all coordinate values are n/a.",
   "SpatialReference": "n/a (no anatomical reference image or contact coordinates distributed upstream)",
   "name": {
     "Description": "Subdural contact identifier"
   },
   "x": {
-    "Description": "x coordinate (n/a; not distributed)"
+    "Description": "x coordinate (n/a; not distributed)",
+    "Format": "number"
   },
   "y": {
-    "Description": "y coordinate (n/a; not distributed)"
+    "Description": "y coordinate (n/a; not distributed)",
+    "Format": "number"
   },
   "z": {
-    "Description": "z coordinate (n/a; not distributed)"
+    "Description": "z coordinate (n/a; not distributed)",
+    "Format": "number"
   }
 }

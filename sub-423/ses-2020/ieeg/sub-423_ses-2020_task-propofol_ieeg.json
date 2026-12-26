@@ -1,8 +1,9 @@
 {
+  "Description": "Single-channel human frontal ECoG epochs concatenated by responsiveness state and source epoch index.",
   "TaskName": "propofol",
-  "TaskDescription": "Propofol sedation/anaesthesia in the operating room (Univ. of Iowa); the release labels each epoch awake, sedated or unconscious (OAA/S-based states of the paper).",
+  "TaskDescription": "No-task resting state during propofol titration. The event labels describe responsiveness.",
   "SamplingFrequency": 1000.0,
-  "SamplingFrequencyNote": "Not stored in figshare 32817989. 1000 Hz is taken from the Stage 2 manuscript (doi:10.31234/osf.io/7gync_v2: '200-ms intracranial ECoG epochs sampled at 1 kHz'; human ECoG 'down sampled to 1000 Hz'); consistent with 201 samples per 200-ms epoch.",
+  "SamplingFrequencyNote": "The Stage 2 paper describes 1 kHz analysis epochs. The no-task protocol names the RZ2 but does not separately specify the acquisition rate.",
   "PowerLineFrequency": 60,
   "RecordingType": "epoched",
   "EpochLength": 0.201,
@@ -15,23 +16,9 @@
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
   "TriggerChannelCount": 0,
-  "iEEGReference": "not stated in the release",
-  "SoftwareFilters": {
-    "MeanSubtraction": {
-      "Description": "mean voltage subtracted from each epoch (authors)"
-    },
-    "LineNoiseRemoval": {
-      "Description": "Chronux rmlinesc per epoch, 9 tapers, time-bandwidth 5, pad 2 (authors)"
-    },
-    "Downsampling": {
-      "Description": "recorded at 2034.5 Hz (TDT RZ2) and down-sampled to 1000 Hz (paper)"
-    }
-  },
-  "HardwareFilters": {
-    "BandPass": {
-      "Description": "0.7-800 Hz, 12 dB/octave, as the paper states for the auditory-stimulation sessions"
-    }
-  },
+  "iEEGReference": "The source does not report the reference for these released epochs.",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a",
   "Manufacturer": "Tucker-Davis Technologies",
   "ManufacturersModelName": "RZ2",
   "ElectricalStimulation": false

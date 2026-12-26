@@ -1,6 +1,9 @@
 {
+  "participant_id": {
+    "Description": "Unique BIDS participant label shared across sessions."
+  },
   "species": {
-    "Description": "species"
+    "Description": "Species of the participant"
   },
   "age": {
     "Description": "age as labelled in the release",
