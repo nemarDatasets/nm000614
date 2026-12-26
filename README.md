@@ -32,7 +32,7 @@ From the Methods section of the Stage 2 report
 
 This dataset follows the BIDS-iEEG layout:
 
-- , , , , , : dataset-level metadata and documentation.
-- : conversion script () and conversion reports.
-- : BrainVision iEEG recordings (, , ) with corresponding , , , and electrode files.
-- : automated QC report.
+- `dataset_description.json`, `participants.tsv`, `participants.json`, `README.md`, `CHANGES`, `LICENSE`: dataset-level metadata and documentation.
+- `code/`: conversion script (`conv32817989.py`) and conversion reports.
+- `sub-*/ieeg/`: BrainVision iEEG recordings (`.vhdr`, `.vmrk`, `.eeg`) with corresponding `*_ieeg.json`, `*_channels.tsv`, `*_events.tsv`, and electrode files.
+- `derivatives/neuralreport/report.html`: automated QC report.
