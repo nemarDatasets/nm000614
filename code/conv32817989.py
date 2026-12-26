@@ -9,7 +9,7 @@ release MAT; equal keys must carry bit-identical data (else abort). One run per 
 Sampling rate: NOT stored in the release. 1000 Hz from the Stage 2 manuscript (PsyArXiv doi:10.31234/osf.io/7gync_v2): "our main
 Registered Report analysis used brief 200-ms intracranial ECoG epochs sampled at 1 kHz"; human data "down sampled to 1000 Hz";
 consistent with 201 samples per 200-ms epoch. Units: not stated anywhere -> n/a.
-Usage: dep1024e_conv32817989.py <release files dir> <out bids dir>"""
+Usage: conv32817989.py <release files dir> <out bids dir>"""
 import os, sys, json, glob, hashlib, collections, shutil
 import numpy as np
 from pathlib import Path
@@ -104,7 +104,7 @@ for (subj, ch), keys in sorted(runs.items()):
     x32.tofile(f"{T}/{base}_ieeg.eeg")
     chname = f"ch{ch}"
     W(f"{T}/{base}_ieeg.vhdr", f"""Brain Vision Data Exchange Header File Version 1.0
-; Written by harness/dep1024e_conv32817989.py from figshare 32817989 (epochs written back to back)
+; Written by code/conv32817989.py from figshare 32817989 (epochs written back to back)
 
 [Common Infos]
 Codepage=UTF-8
@@ -164,7 +164,7 @@ for name in ("participants.json", "task-propofol_events.json", "task-propofol_ch
     shutil.copy2(ROOT / name, Path(T) / name)
 hours = tot_s / 3600
 os.makedirs(f"{T}/code", exist_ok=True)
-shutil.copy2(os.path.abspath(__file__), f"{T}/code/dep1024e_conv32817989.py")
+shutil.copy2(os.path.abspath(__file__), f"{T}/code/conv32817989.py")
 report.update(roundtrip_all_ok=bool(rt_all), hours=hours, n_subjects=len(part), n_runs=len(runs), n_epochs=len(ep), sampling_frequency=FS,
               sampling_frequency_source="Stage 2 manuscript doi:10.31234/osf.io/7gync_v2 (not stored in the release)")
 W(f"{T}/code/conversion_report.json", json.dumps(report, indent=1) + "\n")

@@ -20,10 +20,19 @@ The converter scanned the ten figure MATLAB files listed in `code/conversion_rep
 
 The authors used a Tucker-Davis Technologies RZ2. For the auditory protocol they describe acquisition at 2034.5 Hz, downsampling to 1000 Hz and denoising. They describe mean subtraction and Chronux line noise removal for the pilot. The no-task Methods do not separately specify the original sampling rate. The analysis rate of 1000 Hz comes from the paper. The source does not specify the voltage unit or reference for the deposited series.
 
-The converter in `code/dep1024e_conv32817989.py` writes IEEE float32 samples back to back. Each epoch spans 200 ms from first to last sample and occupies 201 sample intervals (0.201 s) in the file. A New Segment marker and an event row mark each start. Event onsets refer to the concatenated file. The state labels are `awake`, `sedated` and `unconscious` (unresponsive). The dose and epoch numbers come from the source labels.
+The converter in `code/conv32817989.py` writes IEEE float32 samples back to back. Each epoch spans 200 ms from first to last sample and occupies 201 sample intervals (0.201 s) in the file. A New Segment marker and an event row mark each start. Event onsets refer to the concatenated file. The state labels are `awake`, `sedated` and `unconscious` (unresponsive). The dose and epoch numbers come from the source labels.
 
 ## Ethics
 
 From the Methods section of the Stage 2 report
 
 > Research protocols involving human ECoG recording were approved by the University of Iowa Institutional Review Board and the National Institutes of Health, and written informed consent was obtained from all subjects.
+
+## File Organization
+
+This dataset follows the BIDS-iEEG layout:
+
+- , , , , , : dataset-level metadata and documentation.
+- : conversion script () and conversion reports.
+- : BrainVision iEEG recordings (, , ) with corresponding , , , and electrode files.
+- : automated QC report.
