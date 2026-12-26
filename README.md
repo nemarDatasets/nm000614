@@ -8,7 +8,7 @@ Monash University Figshare, version 1, DOI [10.26180/32817989.v1](https://doi.or
 
 ## Scope and labels
 
-The converter scanned the ten figure MATLAB files listed in `the conversion report`. It took 692 human epochs first encountered in `data_figure2A.mat` and 9,000 in `data_figure6.mat`, checking repeated epoch keys for identical values. The other eight files added no unique human epochs. The release excludes macaque data, full continuous recordings, original MATLAB files, separate analysis products and redundant NumPy arrays.
+The converter scanned the ten figure MATLAB files of the source release. It took 692 human epochs first encountered in `data_figure2A.mat` and 9,000 in `data_figure6.mat`, checking repeated epoch keys for identical values. The other eight files added no unique human epochs. The release excludes macaque data, full continuous recordings, original MATLAB files, separate analysis products and redundant NumPy arrays.
 
 `task-propofol` denotes the propofol titration protocol. The session labels follow the source tables and the paper's Summary Table.
 
@@ -33,6 +33,6 @@ From the Methods section of the Stage 2 report
 This dataset follows the BIDS-iEEG layout:
 
 - `dataset_description.json`, `participants.tsv`, `participants.json`, `README.md`, `CHANGES`, `LICENSE`: dataset-level metadata and documentation.
-- `code/`: conversion script (`conv32817989.py`) and conversion reports.
+- `code/`: conversion script (`conv32817989.py`), a short summary (`summary.json`) and a `README.md`. The script is kept for reference. It cannot be run as it is, because it reads a conversion report that is not part of this release.
 - `sub-*/ieeg/`: BrainVision iEEG recordings (`.vhdr`, `.vmrk`, `.eeg`) with corresponding `*_ieeg.json`, `*_channels.tsv`, `*_events.tsv`, and electrode files.
 - `derivatives/neuralreport/report.html`: automated QC report.

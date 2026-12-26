@@ -1,3 +1,6 @@
+1.0.7	2026-12-26
+  - README.md and code/README.md: stated that the conversion report is not part of this release and that code/conv32817989.py cannot be run without it. No recording changed.
+
 1.0.6	2026-12-26
   - Update dataset_description.json and .nemar/metadata.json author lists to include all 7 source creators from Monash Figshare 10.26180/32817989.v1 (added Matthew I. Banks, Kirill V. Nourski, and Nao Tsuchiya in exact DataCite source order).
   - Restore missing file and directory names in README.md File Organization section (dataset_description.json, participants.tsv, CHANGES, sub-*/ieeg/, derivatives/neuralreport/report.html).
