@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Common signatures of loss of responsiveness in human and macaque electrocorticogram",
-  "description": "This BIDS derivative dataset contains human frontal subdural electrocorticography (ECoG) epochs from neurosurgical epilepsy patients at the University of Iowa, recorded across awake, sedated, and unconscious propofol states. It comprises 9,692 noncontiguous 200-ms epochs from 8 patients, converted from the upstream Monash Figshare deposit into BrainVision float32 BIDS-iEEG format with per-epoch state and dose events. It supports cross-species analysis of signatures of loss of responsiveness; macaque recordings are excluded.",
-  "methods_description": "Subdural ECoG was acquired with a Tucker-Davis Technologies RZ2 system at 2034.5 Hz, downsampled to 1000 Hz, denoised, and segmented into 200-ms epochs across propofol states. Epochs were mean-subtracted and line-noise filtered with Chronux rmlinesc (9 tapers, TW=5, pad=2). The upstream arrays were then converted to BrainVision IEEE float32 BIDS-iEEG format.",
+  "description": "A BIDS-iEEG derivative containing human frontal subdural electrocorticography (ECoG) epochs recorded during propofol titration, extracted from a cross-species study of loss of responsiveness. It includes 9,692 noncontiguous 200-ms epochs from eight participants, labeled as awake, sedated or unconscious, across auditory, no-task resting and pilot sessions. Macaque data and continuous recordings are excluded.",
+  "methods_description": "Human frontal subdural ECoG was recorded with a Tucker-Davis Technologies RZ2 during propofol titration. Auditory-protocol data were acquired at 2034.5 Hz, downsampled to 1000 Hz and denoised; the pilot used mean subtraction and Chronux line noise removal. Epochs of 200 ms were extracted from the source MATLAB files and written as IEEE float32 BrainVision files with event markers.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,7 +21,12 @@
     "Kirill V. Nourski": {},
     "Naotsugu Tsuchiya": {
       "orcid": "0000-0003-4216-8701"
-    }
+    },
+    "Hemmi Chikayo": {},
+    "Nicholas Price": {
+      "orcid": "0000-0001-9404-7704"
+    },
+    "Nao Tsuchiya": {}
   },
   "keywords": [
     {
@@ -29,6 +34,9 @@
     },
     {
       "term": "ECoG"
+    },
+    {
+      "term": "iEEG"
     },
     {
       "term": "Propofol",
@@ -39,15 +47,14 @@
       "term": "loss of responsiveness"
     },
     {
-      "term": "anesthesia"
-    },
-    {
       "term": "Consciousness",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D003243"
     },
     {
-      "term": "iEEG"
+      "term": "Anesthesia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000758"
     }
   ],
   "related_identifiers": [
@@ -82,6 +89,7 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -90,5 +98,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ba15dfbb6a3ecc73667f6808a737ab75580f353836f855c351c6132aa5e7c282"
+  "source_hash": "e82c1d56b175604f6c38179dc6026ff7ee9018cae0700d5dc736ba85fb1ff0df"
 }
