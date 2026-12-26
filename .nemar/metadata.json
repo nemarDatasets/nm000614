@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Common signatures of loss of responsiveness in human and macaque electrocorticogram",
-  "description": "A BIDS-iEEG derivative containing human frontal subdural electrocorticography (ECoG) epochs recorded during propofol titration, extracted from a cross-species study of loss of responsiveness. It includes 9,692 noncontiguous 200-ms epochs from eight participants, labeled as awake, sedated or unconscious, across auditory, no-task resting and pilot sessions. Macaque data and continuous recordings are excluded.",
-  "methods_description": "Human frontal subdural ECoG was recorded with a Tucker-Davis Technologies RZ2 during propofol titration. Auditory-protocol data were acquired at 2034.5 Hz, downsampled to 1000 Hz and denoised; the pilot used mean subtraction and Chronux line noise removal. Epochs of 200 ms were extracted from the source MATLAB files and written as IEEE float32 BrainVision files with event markers.",
+  "description": "A BIDS-iEEG derivative containing only the human frontal subdural electrocorticography (ECoG) epochs from a propofol titration study on loss of responsiveness. Eight participants contribute 11 single-channel recordings comprising 9,692 noncontiguous 200-ms epochs, labelled as awake, sedated or unconscious. The data were extracted from a Monash Figshare deposit, and macaque recordings are excluded.",
+  "methods_description": "Human frontal subdural ECoG was recorded with a Tucker-Davis Technologies RZ2 system during propofol titration, in auditory stimulation and no-task resting sessions. The authors describe acquisition at 2034.5 Hz, downsampling to 1000 Hz and denoising. For the pilot they describe mean subtraction and Chronux line noise removal. Epochs of 200 ms were extracted from MATLAB files and written as BrainVision IEEE float32 files with event markers.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -40,21 +40,22 @@
     },
     {
       "term": "Propofol",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015742"
+      "subject_scheme": "MeSH"
     },
     {
       "term": "loss of responsiveness"
     },
     {
-      "term": "Consciousness",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003243"
+      "term": "anesthesia"
     },
     {
-      "term": "Anesthesia",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000758"
+      "term": "consciousness"
+    },
+    {
+      "term": "human"
+    },
+    {
+      "term": "auditory stimulation"
     }
   ],
   "related_identifiers": [
@@ -66,7 +67,7 @@
     {
       "identifier": "10.31234/osf.io/7gync_v2",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000614",
@@ -98,5 +99,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "e82c1d56b175604f6c38179dc6026ff7ee9018cae0700d5dc736ba85fb1ff0df"
+  "source_hash": "9c26998f518f821b41dfaeb8b6bbe9871d8378049d061044711b4f8daacd788f"
 }
