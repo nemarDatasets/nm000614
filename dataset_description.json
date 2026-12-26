@@ -3,28 +3,12 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Authors": {
-    "Daisuke Shimaoka": {
-      "orcid": "0000-0002-9435-5448"
-    },
-    "Chikayo Hemmi": {
-      "orcid": "0009-0002-3815-8164"
-    },
-    "Angus Leung": {
-      "orcid": "0000-0003-0926-5534"
-    },
-    "Nicholas Seow Chiang Price": {},
-    "Matthew I. Banks": {},
-    "Kirill V. Nourski": {},
-    "Naotsugu Tsuchiya": {
-      "orcid": "0000-0003-4216-8701"
-    },
-    "Hemmi Chikayo": {},
-    "Nicholas Price": {
-      "orcid": "0000-0001-9404-7704"
-    },
-    "Nao Tsuchiya": {}
-  },
+  "Authors": [
+    "Daisuke Shimaoka",
+    "Chikayo Hemmi",
+    "Angus Leung",
+    "Nicholas Seow Chiang Price"
+  ],
   "HowToAcknowledge": "Please cite \"Common signatures of loss of responsiveness in human and macaque electrocorticogram\" (https://doi.org/10.26180/32817989.v1) and the associated study (https://doi.org/10.31234/osf.io/7gync_v2).",
   "EthicsApprovals": [
     "Research protocols involving human ECoG recording were approved by the University of Iowa Institutional Review Board and the National Institutes of Health, and written informed consent was obtained from all subjects."
