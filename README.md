@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000614-blue)](https://doi.org/10.82901/nemar.nm000614)
+
 # Common signatures of loss of responsiveness in human and macaque electrocorticogram
 
 This BIDS-iEEG derivative contains only the human frontal subdural ECoG epochs from the propofol study. Eight participants contribute 11 single-channel BrainVision files. The 9,692 noncontiguous epochs contain 1,948,092 samples in total (0.5411 hours of stored data).
