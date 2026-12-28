@@ -38,5 +38,6 @@
       "Description": "Extraction of the human-only 200-ms ECoG epoch arrays (TimeSeries_all and data_barcode(2).TimeSeries) from Monash Figshare 10.26180/32817989.v1 into BrainVision IEEE float32 BIDS-iEEG format (macaque recordings excluded)."
     }
   ],
-  "Version": "1.0.7"
+  "Version": "1.0.7",
+  "DatasetDOI": "10.82901/nemar.nm000614"
 }
